@@ -16,3 +16,6 @@
 [submodule "apps/onboarding"]
 	path = apps/onboarding
 	url = ../kode-app-onboarding.git
+[submodule "apps/stepper"]
+	path = apps/stepper
+	url = ../kode-app-stepper.git
