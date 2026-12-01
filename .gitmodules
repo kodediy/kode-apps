@@ -43,3 +43,6 @@
 [submodule "apps/webcam"]
 	path = apps/webcam
 	url = ../kode-app-webcam.git
+[submodule "apps/linterna"]
+	path = apps/linterna
+	url = ../kode-app-linterna.git
