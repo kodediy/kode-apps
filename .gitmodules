@@ -43,3 +43,6 @@
 [submodule "apps/webcam"]
 	path = apps/webcam
 	url = ../kode-app-webcam.git
+[submodule "apps/reloj_arena"]
+	path = apps/reloj_arena
+	url = ../kode-app-reloj_arena.git
