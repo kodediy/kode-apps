@@ -43,3 +43,6 @@
 [submodule "apps/webcam"]
 	path = apps/webcam
 	url = ../kode-app-webcam.git
+[submodule "apps/cronometro"]
+	path = apps/cronometro
+	url = ../kode-app-cronometro.git
