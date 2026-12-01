@@ -43,3 +43,6 @@
 [submodule "apps/webcam"]
 	path = apps/webcam
 	url = ../kode-app-webcam.git
+[submodule "apps/arpones"]
+	path = apps/arpones
+	url = ../kode-app-arpones.git
