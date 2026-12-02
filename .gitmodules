@@ -43,3 +43,6 @@
 [submodule "apps/webcam"]
 	path = apps/webcam
 	url = ../kode-app-webcam.git
+[submodule "apps/kody_decide"]
+	path = apps/kody_decide
+	url = ../kode-app-kody_decide.git
