@@ -46,3 +46,6 @@
 [submodule "apps/ajedrez"]
 	path = apps/ajedrez
 	url = ../kode-app-ajedrez.git
+[submodule "apps/kodymon"]
+	path = apps/kodymon
+	url = ../kode-app-kodymon.git
